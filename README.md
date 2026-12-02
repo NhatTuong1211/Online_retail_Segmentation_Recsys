@@ -33,8 +33,9 @@ End-to-end exploratory data analysis, revenue/return decomposition, RFM customer
 │   ├── RQ2.ipynb              # RFM feature engineering & K-Means clustering
 │   ├── RQ3.ipynb              # Market basket analysis with Apriori (mlxtend)
 │   └── data_summary.txt       # Summary statistics snapshot
-├── BÁO CÁO HỌC PHẦN 26-12.pdf # Course technical report
-├── Slide - BÁO CÁO HỌC PHẦN.pdf
+├── reports
+│   ├──BÁO CÁO HỌC PHẦN 26-12.pdf # Course technical report
+│   ├── Slide - BÁO CÁO HỌC PHẦN.pdf
 └── README.md
 ```
 
