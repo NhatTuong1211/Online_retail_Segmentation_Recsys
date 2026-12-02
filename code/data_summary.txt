@@ -1,0 +1,22 @@
+TỔNG HỢP THỐNG KÊ DỮ LIỆU ONLINE RETAIL
+1. THÔNG TIN CHUNG:
+- Số dòng ban đầu: 541909
+- Số dòng sau xử lý: 392692
+- Số cột: 16
+- Khoảng thời gian: 2010-12-01 08:26:00 đến 2011-12-09 12:50:00
+
+2. KHÁCH HÀNG:
+- Số khách hàng: 4338
+- Số giao dịch trung bình/khách: 90.52
+
+3. SẢN PHẨM:
+- Số sản phẩm: 3665
+- Số mô tả: 3866
+
+4. ĐỊA LÝ:
+- Số quốc gia: 37
+
+5. THỐNG KÊ GIAO DỊCH:
+- Tổng doanh thu: £8,887,208.89
+- Doanh thu trung bình/giao dịch: £22.63
+- Số lượng trung bình/giao dịch: 13.12

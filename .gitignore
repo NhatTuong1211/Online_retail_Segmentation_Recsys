@@ -1,0 +1,17 @@
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Raw & Processed Datasets (too large for Git; download from UCI link in README)
+*.csv
+*.xlsx
+*.xls
